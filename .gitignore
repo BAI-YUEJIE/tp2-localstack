@@ -1,0 +1,32 @@
+# Fichiers système macOS
+.DS_Store
+._.DS_Store
+.Spotlight-V100
+.Trashes
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*~
+.*.swp
+
+# Fichiers Terraform/OpenTofu
+.terraform/
+.terraform.lock.hcl
+.terraform.lock.hcl.json
+.tofu/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Fichiers de log
+*.log
+logs/
+
+# Fichiers sensibles
+*.pem
+*.key
+*.secret
+.env
+.aws/
